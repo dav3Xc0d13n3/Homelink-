@@ -1,0 +1,28 @@
+services:
+  homelink-gateway:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: homelink-gateway:latest
+    container_name: homelink-gateway
+    restart: unless-stopped
+    network_mode: host
+    cap_add:
+      - NET_ADMIN
+      - SYS_MODULE
+    devices:
+      - /dev/net/tun:/dev/net/tun
+    sysctls:
+      - net.ipv4.ip_forward=1
+    environment:
+      HOMELINK_GATEWAY_NAME: "HomeLink-GW"
+      HOMELINK_PUBLIC_ENDPOINT: "home.example.duckdns.org"
+      HOMELINK_DATA_DIR: "/var/lib/homelink"
+      HOMELINK_API_BIND_IP: "auto-lan"
+      HOMELINK_WAN_INTERFACE: "auto"
+    volumes:
+      - homelink_data:/var/lib/homelink
+      - ./config.example.json:/etc/homelink/config.json:ro
+
+volumes:
+  homelink_data:

@@ -1,0 +1,21 @@
+{
+  "gateway_name": "HomeLink-Termux",
+  "data_dir": "",
+  "api_bind_ip": "auto-lan",
+  "api_port": 8443,
+  "wg_interface": "wg-user",
+  "wg_port": 51820,
+  "wg_subnet": "10.66.0.0/24",
+  "wg_mtu": 1420,
+  "public_endpoint": "",
+  "dns_servers": ["1.1.1.1", "9.9.9.9"],
+  "session_days": 30,
+  "pairing_ttl_seconds": 300,
+  "relay": {
+    "enabled": true,
+    "relay_public_key": "",
+    "relay_endpoint": "<VPS_PUBLIC_IP>:51821",
+    "link_ip": "10.77.0.2/32",
+    "public_wg_port": 51820
+  }
+}

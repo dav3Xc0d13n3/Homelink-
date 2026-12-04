@@ -1,0 +1,10 @@
+{
+  "data_dir": "/var/lib/homelink-relay",
+  "link_interface": "wg-link",
+  "link_cidr": "10.77.0.1/24",
+  "gateway_link_ip": "10.77.0.2/32",
+  "link_port": 51821,
+  "public_wg_port": 51820,
+  "wan_interface": "auto",
+  "allow_ssh": false
+}

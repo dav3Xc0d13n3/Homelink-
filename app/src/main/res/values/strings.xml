@@ -1,0 +1,132 @@
+<resources>
+    <string name="app_name">HomeLink</string>
+    <string name="preview_badge_label">DIAGNOSTICS PREVIEW</string>
+    <string name="preview_banner_subtitle">Diagnostics tab uses Stage 1 preview scenarios until Stage 5</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_pair">Pair</string>
+    <string name="nav_diagnostics">Diagnostics</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Home Screen -->
+    <string name="home_gateway_card_title">Home Gateway</string>
+    <string name="home_connect_action">Connect</string>
+    <string name="home_disconnect_action">Disconnect</string>
+    <string name="home_status_disconnected">Disconnected</string>
+    <string name="home_status_checking">Checking Gateway…</string>
+    <string name="home_status_handshaking">Handshaking…</string>
+    <string name="home_status_verifying">Verifying Internet…</string>
+    <string name="home_status_connected">Connected</string>
+    <string name="home_status_error">Attention Required</string>
+    <string name="home_verified_note">Handshake confirmed · Internet verified via home</string>
+    <string name="home_unverified_note">Traffic is not routed through home</string>
+    <string name="home_label_network">Network</string>
+    <string name="home_label_duration">Duration</string>
+    <string name="home_label_speed">Throughput</string>
+    <string name="home_label_rx">Tunnel RX</string>
+    <string name="home_label_tx">Tunnel TX</string>
+    <string name="home_label_handshake">Last Handshake</string>
+    <string name="home_low_data_title">Low-Data Mode</string>
+    <string name="home_low_data_summary_fmt">%ds keepalive · network-change reconnect only · no idle polling</string>
+    <string name="home_low_data_off_summary">Standard 25s keepalive · active link checks</string>
+    <string name="home_not_paired_title">No Gateway Paired</string>
+    <string name="home_not_paired_body">Pair your phone with your home gateway to route traffic over WireGuard.</string>
+    <string name="home_go_to_pair">Open Pairing Wizard</string>
+
+    <!-- Pairing Wizard (Stage 1 & Stage 2) -->
+    <string name="pair_title">Gateway Pairing</string>
+    <string name="pair_subtitle">Bind this phone to your home WireGuard gateway over pinned HTTPS without manual config files.</string>
+    <string name="pair_step_capture">1. Capture</string>
+    <string name="pair_step_exchange">2. Key Exchange</string>
+    <string name="pair_step_paired">3. Paired</string>
+    <string name="pair_tab_qr">Scan QR</string>
+    <string name="pair_tab_code">6-Digit Code</string>
+    <string name="pair_qr_hint">Align the QR code shown by your home gateway container</string>
+    <string name="pair_simulate_qr_btn">Simulate QR Scan</string>
+    <string name="pair_code_hint">Enter single-use 6-digit code shown on your home gateway</string>
+    <string name="pair_code_ttl_fmt">Single-use code expires in %s</string>
+    <string name="pair_submit_code_btn">Pair with Code</string>
+    <string name="pair_exchange_title">On-Device Key Exchange (Preview)</string>
+    <string name="pair_pubkey_label">Device Public Key</string>
+    <string name="pair_keystore_note">Private key stays inside Android Keystore hardware-backed storage and is never exported or logged.</string>
+    <string name="pair_confirm_btn">Complete Simulated Pairing</string>
+    <string name="pair_back_btn">Back</string>
+    <string name="pair_paired_badge">Gateway Linked</string>
+    <string name="pair_endpoint_label">Discovered Endpoint</string>
+    <string name="pair_tunnel_ip_label">Assigned Tunnel IP</string>
+    <string name="pair_session_expiry_label">Session Expiry</string>
+    <string name="pair_gateway_key_label">Gateway Public Key</string>
+    <string name="pair_revoke_btn">Revoke Device &amp; Re-pair</string>
+
+    <!-- Stage 2 Pairing Strings -->
+    <string name="stage2_badge">KEYSTORE · PINNED HTTPS</string>
+    <string name="stage2_debug_fake_badge">DEBUG FAKE GATEWAY</string>
+    <string name="stage2_wifi_title">Step 1: Verify Home Wi-Fi</string>
+    <string name="stage2_wifi_why">Pairing must happen on your home Wi-Fi so your phone registers its WireGuard public key directly over your home LAN before trusting remote endpoints.</string>
+    <string name="stage2_wifi_refresh">Refresh Network</string>
+    <string name="stage2_wifi_read_ssid">Read Wi-Fi SSID</string>
+    <string name="stage2_wifi_continue">Continue to Scan / Code</string>
+    <string name="stage2_camera_perm_title">Camera Access Needed</string>
+    <string name="stage2_camera_perm_body">Grant camera permission to scan the pairing QR code shown by your home gateway.</string>
+    <string name="stage2_camera_grant_btn">Grant Camera Permission</string>
+    <string name="stage2_gateway_url_label">Gateway HTTPS URL</string>
+    <string name="stage2_fingerprint_label">Gateway SHA-256 Fingerprint (optional for CA certs)</string>
+    <string name="stage2_posting_title">Step 3: Pinned HTTPS /pair</string>
+    <string name="stage2_posting_body">Verifying gateway TLS fingerprint and registering this device’s WireGuard public key…</string>
+    <string name="stage2_saving_title">Step 4: Encrypting Configuration</string>
+    <string name="stage2_saving_body">Wrapping gateway endpoint, tunnel IP, and DNS in Android Keystore AES-256-GCM…</string>
+    <string name="stage2_success_title">Step 5: Home Gateway Paired</string>
+    <string name="stage2_dns_label">Tunnel DNS</string>
+    <string name="stage2_fingerprint_pinned_label">Pinned TLS Fingerprint</string>
+    <string name="stage2_open_settings">View in Settings</string>
+    <string name="stage2_pair_again">Re-pair Gateway</string>
+
+    <!-- Settings Screen (Stage 2) -->
+    <string name="settings_title">Device &amp; Gateway Settings</string>
+    <string name="settings_identity_title">Device Identity &amp; Keys</string>
+    <string name="settings_device_id_label">Device ID</string>
+    <string name="settings_device_name_label">Device Name</string>
+    <string name="settings_save_name_btn">Save Name</string>
+    <string name="settings_generate_keys_btn">Generate WireGuard Keypair</string>
+    <string name="settings_unpair_btn">Unpair this device</string>
+    <string name="settings_unpair_dialog_title">Unpair this device?</string>
+    <string name="settings_unpair_dialog_body">This permanently deletes your on-device WireGuard private/public keys and saved gateway configuration from Android Keystore.</string>
+    <string name="settings_unpair_confirm">Delete Keys &amp; Unpair</string>
+    <string name="settings_cancel">Cancel</string>
+    <string name="settings_not_paired_title">No Gateway Configured</string>
+    <string name="settings_not_paired_body">Use the Pairing tab while connected to your home Wi-Fi to bind this device.</string>
+
+    <!-- Diagnostics & Error Mapping (Stage 5) -->
+    <string name="diag_title">Connection Diagnostics</string>
+    <string name="diag_subtitle">Live verification checks and error analysis for your home WireGuard path</string>
+    <string name="diag_run_checks_btn">Run checks</string>
+    <string name="diag_running_checks_btn">Running checks…</string>
+    <string name="diag_copy_report_btn">Copy diagnostic report</string>
+    <string name="diag_report_copied_label">Diagnostic report copied (keys, tokens &amp; public IPs redacted)</string>
+    <string name="diag_pipeline_title">Diagnostic Checks</string>
+    <string name="diag_latency_sparkline_label">Latency History</string>
+    <string name="diag_metric_latency">Latency</string>
+    <string name="diag_metric_routing">Routing Mode</string>
+    <string name="diag_metric_keepalive">Keepalive</string>
+    <string name="diag_low_data_settings_title">Low-Data Controls</string>
+    <string name="diag_keepalive_slider_label">Persistent Keepalive Interval</string>
+    <string name="diag_network_only_label">Reconnect on network change only</string>
+    <string name="diag_no_idle_polling_label">Idle background polling</string>
+    <string name="diag_disabled_badge">Disabled</string>
+    <string name="diag_cgnat_note_title">CGNAT &amp; NAT Traversal Note</string>
+    <string name="diag_cgnat_note_body">Direct UDP is tried first, then stateless NAT hole-punching, then your optional self-hosted relay. Symmetric CGNAT on both home ISP and mobile carrier blocks direct UDP and requires a relay.</string>
+    <string name="home_view_diagnostics_btn">View diagnostics</string>
+    <string name="error_likely_cause_label">Likely cause</string>
+    <string name="error_suggested_fix_label">Suggested fix</string>
+
+    <!-- Low Data Connect & Data Accounting (Stage 6) -->
+    <string name="low_data_section_title">Low Data Connect</string>
+    <string name="low_data_keepalive_title">Persistent keepalive interval</string>
+    <string name="low_data_nat_warning">Very long or disabled keepalive lets your carrier or router NAT mapping expire, so incoming traffic from home may stall until your phone sends a packet.</string>
+    <string name="low_data_reconnect_title">Reconnect behaviour</string>
+    <string name="network_profile_title">Network profile</string>
+    <string name="network_profile_honesty_note">Used only for display and choosing keepalive/transport defaults. HomeLink never spoofs HTTP headers, hosts, or TLS SNI.</string>
+    <string name="home_data_disclaimer">Routed traffic still uses your mobile data plan unless your carrier provides a zero-rated or authorised arrangement. HomeLink does not make mobile data free.</string>
+    <string name="home_data_relay_note">Relay note: A CGNAT VPS relay adds round-trip latency only — it adds zero extra mobile data beyond standard WireGuard framing.</string>
+</resources>

@@ -1,0 +1,23 @@
+{
+  "gateway_name": "HomeLink-GW",
+  "data_dir": "/var/lib/homelink",
+  "api_bind_ip": "auto-lan",
+  "api_port": 8443,
+  "wg_interface": "wg0",
+  "wg_port": 51820,
+  "wg_subnet": "10.66.0.0/24",
+  "wg_mtu": 1420,
+  "public_endpoint": "home.example.duckdns.org",
+  "wan_interface": "auto",
+  "dns_servers": ["1.1.1.1", "9.9.9.9"],
+  "session_days": 30,
+  "pairing_ttl_seconds": 300,
+  "relay": {
+    "enabled": false,
+    "relay_public_key": "",
+    "relay_endpoint": "203.0.113.10:51821",
+    "link_ip": "10.77.0.2/32",
+    "link_interface": "wg-relay",
+    "public_wg_port": 51820
+  }
+}

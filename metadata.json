@@ -1,0 +1,6 @@
+{
+  "name": "HomeLink",
+  "description": "Private WireGuard tunnel routing mobile traffic through your home internet gateway.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,30 @@
+services:
+  homelink-relay:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: homelink-relay:latest
+    container_name: homelink-relay
+    restart: unless-stopped
+    network_mode: host
+    cap_add:
+      - NET_ADMIN
+      - SYS_MODULE
+    devices:
+      - /dev/net/tun:/dev/net/tun
+    sysctls:
+      - net.ipv4.ip_forward=1
+    environment:
+      HOMELINK_RELAY_DATA_DIR: "/var/lib/homelink-relay"
+      HOMELINK_RELAY_LINK_INTERFACE: "wg-link"
+      HOMELINK_RELAY_LINK_PORT: "51821"
+      HOMELINK_RELAY_PUBLIC_WG_PORT: "51820"
+      HOMELINK_RELAY_WAN_INTERFACE: "auto"
+      # Set to "true" only if administering this host over SSH on TCP/22:
+      HOMELINK_RELAY_ALLOW_SSH: "false"
+    volumes:
+      - homelink_relay_data:/var/lib/homelink-relay
+      - ./config.example.json:/etc/homelink-relay/config.json:ro
+
+volumes:
+  homelink_relay_data:
